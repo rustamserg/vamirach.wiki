@@ -1,6 +1,6 @@
 Welcome to the PuzzleRPG wiki!
 
-Overview
+# Overview
 * PuzzleRPG is turn based smartphone roguelike
 * Target audience are RPG fans in public transport, playing with 1 hand
 * The game should have simple visuals but deep gameplay - nearly like MUDs of the past
@@ -9,7 +9,7 @@ Overview
 * To survive, the character must fulfil primary needs (to eat, to sleep, etc)
 * The difficulty escalates over time, so the only way to survive is to develop more and more advanced tools
 
-Core gameplay
+# Core gameplay
 * The game world is presented as field of hexagons
 * The character is prehistoric man. Always in the middle of the screen.
 * Few first goals are to craft a weapon, to hunt a deer, to make a fire, to cook a food
