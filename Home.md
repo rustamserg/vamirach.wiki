@@ -50,4 +50,4 @@ Welcome to the PuzzleRPG wiki!
      * Better not. One use-trigger per hexagon.
 * Attack is high priority action, executed on an enemy or prey in a hexagon
   * What does it mean high priority?
-     * If a wolf get into hexagon with fire, action on that hexagon will be atack wolf, not use fire. Because attack have higher priority than use
+     * If a wolf gets into hexagon with fire, action on that hexagon will be atack wolf, not use fire. Because attack have higher priority than use
