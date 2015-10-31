@@ -53,7 +53,7 @@ Welcome to the PuzzleRPG wiki!
 * Any item from inventory can be taken to hands
   * This affects an action triggered by interacting with a hexagon
   * For example, clicking on an empty hexagon with a stone in hand is to put the stone in the hexagon
-* There is map
+* There is a map
   * It is initially covered by fog of war
 
 #UI
@@ -65,3 +65,9 @@ Welcome to the PuzzleRPG wiki!
   * Advanced info (like armor weared) to be shown in inventory screen only
 
 #Story
+* The character is prehistoric scout
+* His mission is to pioneer the new island
+* Hovewer, after he got to the island, his tribe was forced to escape to a safer place
+  * He have seen a smoke signals in a sky - the message from his tribe
+* So he hopes to survive long enough, until the tribe comes back
+  * Or help the next scout to sucseed, if he fails
