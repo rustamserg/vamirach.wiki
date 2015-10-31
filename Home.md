@@ -5,27 +5,22 @@ Welcome to the PuzzleRPG wiki!
 * Target audience are RPG fans in public transport, playing with 1 hand
 * The game should have simple visuals but deep gameplay - nearly like MUDs of the past
 * The goal of the game is to survive as long as possible in randomly generated world
-  * So eventually the character will always die. Which gameplay feature will guarantee it?
-     * Escalating  difficulty. Eventually you run out of food etc
+  * Escalating difficulty ensures that survival is challenging
+  * It is theoretically impossible to survive for long time
+  * Yet, earlier sessions help to progress in later sessions somehow, skipping early steps
+    * Cool way is to let player to find a ruined base from previous session with something left
 * The gameplay is about collecting resources, crafting valuables and fighting enemies
-  * Can resources be collected from the beginning?
-     * Yes
-  * Can valuables be crafted from collected resources?
-     * Yes
-  * Can enemies be defeated with weapons crafted from resources?
-     * Yes
-* To survive, the character must fulfil primary needs (to eat, to sleep, etc)
-  * So the character should have tiredness, feel starvation to die or become weak in time?
-     * Yes
-  * Where does the character find the food?
-     * Collect vegetables and fruits, hunt deers etc
-  * Where and how the character can have a rest?
-     * Probably there are safe places on the map, like caves
-  * Will I need more and more food over the time?
-     * Don't think so. Instead, it's harder and harder to get enough food
+  * Resources can be collected from the very beginning
+  * Valuables be crafted from collected resources
+  * Enemies can be defeated with weapons crafted from resources
+* To survive, the character must fulfil primary needs (to eat, to sleep, to heal injuries)
+  * The character becomes tired without sleep, hungry without food, and needs to heal damage taken
+  * Primary sources of food are collecting and hunting
+  * It's harder and harder to aquire enough food as the game progresses
+  * It's only possible to rest near fire at night, as animals afraid of fire
+  * The amount of tiredness removed depends on safety of the place (having walls, roof etc)
 * The difficulty escalates over time, so the only way to survive is to develop more and more advanced tools
-  * The tools means weapons and something to gather more food?
-     * Spear, Shovel, Bow, Torch, Mace, Mining tools, Fishing pole, ...
+  * The tools are ranging from weapons like spear to garden tools like shovel
 
 # Core gameplay
 * The game world is presented as field of hexagons
@@ -51,3 +46,35 @@ Welcome to the PuzzleRPG wiki!
 * Attack is high priority action, executed on an enemy or prey in a hexagon
   * What does it mean high priority?
      * If a wolf gets into hexagon with fire, action on that hexagon will be atack wolf, not use fire. Because attack have higher priority than use
+
+
+
+Core gameplay
+* The game world is presented as field of hexagons
+* The game is turn based
+* The character is prehistoric man. Always in the middle of the screen.
+* The character can spend a turn to move to:
+** Move to neighbour empty hexagon
+** Do an action on non-empty neighbour hexagon
+* Up to 6 neighbour hexagons are interactive. Others are not
+* There are 5 rows of hexagons on screen, containing 5 hexagons each
+** 3 rows of 5 full hexagons
+** 2 rows of 4 full and 2 half-hexagons
+* Few first goals are:
+** To craft a weapon
+** To hunt a deer
+** To make a fire
+** To cook a food
+* Those goals are achievable through actions on hexagons:
+** To pick a stick, a liana, and a sharp stone
+** To attack a deer
+** To pick up a wood for the fire
+** To cook a meat of the deer on the fire
+* Picked up items are put into inventory
+** Inventory is 5×5 grid of square slots
+** One item per inventory slot
+** Can craft simple items in the inventory
+
+UI
+* There is a button to show and hide inventory
+* There are meters of health, hunger and fatigue
