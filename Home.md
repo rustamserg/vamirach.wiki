@@ -11,7 +11,7 @@ Welcome to the PuzzleRPG wiki!
     * Cool way is to let player to find a ruined base from previous session with something left
 * The gameplay is about collecting resources, crafting valuables and fighting enemies
   * Resources can be collected from the very beginning
-  * Valuables be crafted from collected resources
+  * Valuables are crafted from collected resources
   * Enemies can be defeated with weapons crafted from resources
 * To survive, the character must fulfil primary needs (to eat, to sleep, to heal injuries)
   * The character becomes tired without sleep, hungry without food, and needs to heal damage taken
@@ -24,57 +24,44 @@ Welcome to the PuzzleRPG wiki!
 
 # Core gameplay
 * The game world is presented as field of hexagons
-  * Will I know what is located on adjusted cells?
-      * Yes
-* The character is prehistoric man. Always in the middle of the screen.
-* Few first goals are to craft a weapon, to hunt a deer, to make a fire, to cook a food
 * The game is turn based
-  * What will happen after turn end and before my next turn?
-    * Enemy turn
-* The character can spend a turn to move to adjasted hexagon, or to do a context dependent action on a current hexagon
-  * Is it gonna be some action points for that?
-     * Feel like action points are redundant. More like move and action at once, or move then action and you can spend action as move - DnD like
-* Possible actions on a hexagon are : collect, use and attack
-  * Use means crafting?
-    * Use fire to cook, use anvil to make a sword, etc. In wide sense - yed. Like crafting food :) Or open door, setup/arm trap.
-* Collect is low priority action, executed when there is nothing to use or attack. Example: pick up a stone
-  * Is it done automatically?
-    * I would prefer to minimize user input needed
-* Use is medium priority action, executed on an object if there is nothing to attack. Example: use a fire to cook
-  * Can it be many different actions for use?
-     * Better not. One use-trigger per hexagon.
-* Attack is high priority action, executed on an enemy or prey in a hexagon
-  * What does it mean high priority?
-     * If a wolf gets into hexagon with fire, action on that hexagon will be atack wolf, not use fire. Because attack have higher priority than use
-
-
-
-Core gameplay
-* The game world is presented as field of hexagons
-* The game is turn based
+  * No action points. One turn - one action
+  * Enemy turn always follows player's turn
 * The character is prehistoric man. Always in the middle of the screen.
 * The character can spend a turn to move to:
-** Move to neighbour empty hexagon
-** Do an action on non-empty neighbour hexagon
+  * Move to adjacent empty hexagon
+  * Do an action on non-empty adjacent hexagon
 * Up to 6 neighbour hexagons are interactive. Others are not
 * There are 5 rows of hexagons on screen, containing 5 hexagons each
-** 3 rows of 5 full hexagons
-** 2 rows of 4 full and 2 half-hexagons
+  * 3 rows of 5 full hexagons
+  * 2 rows of 4 full and 2 half-hexagons
+* All content of on-screen hexagons is visible
 * Few first goals are:
-** To craft a weapon
-** To hunt a deer
-** To make a fire
-** To cook a food
+  * To craft a weapon
+  * To hunt a deer
+  * To make a fire
+  * To cook a food
 * Those goals are achievable through actions on hexagons:
-** To pick a stick, a liana, and a sharp stone
-** To attack a deer
-** To pick up a wood for the fire
-** To cook a meat of the deer on the fire
+  * To pick a stick, a liana, and a sharp stone
+  * To attack a deer
+  * To pick up a wood for the fire
+  * To cook a meat of the deer on the fire
 * Picked up items are put into inventory
-** Inventory is 5×5 grid of square slots
-** One item per inventory slot
-** Can craft simple items in the inventory
+  * Inventory is 5×5 grid of square slots
+  * One item per inventory slot
+  * Can craft simple items in the inventory
+* Any item from inventory can be taken to hands
+  * This affects an action triggered by interacting with a hexagon
+  * For example, clicking on an empty hexagon with a stone in hand is to put the stone in the hexagon
+* There is map
+  * It is initially covered by fog of war
 
-UI
-* There is a button to show and hide inventory
+#UI
 * There are meters of health, hunger and fatigue
+* There is an item that is in hands currently
+* Therr is a butyon to show and hide map
+* There is a button to show and hide inventory
+* Inventory is a separate UI
+  * Advanced info (like armor weared) to be shown in inventory screen only
+
+#Story
