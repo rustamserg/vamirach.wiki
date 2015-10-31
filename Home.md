@@ -70,4 +70,4 @@ Welcome to the PuzzleRPG wiki!
 * Hovewer, after he got to the island, his tribe was forced to escape to a safer place
   * He have seen a smoke signals in a sky - the message from his tribe
 * So he hopes to survive long enough, until the tribe comes back
-  * Or help the next scout to sucseed, if he fails
+  * Or help the next scout to sucseed, at least
