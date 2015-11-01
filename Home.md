@@ -69,3 +69,6 @@ Welcome to the PuzzleRPG wiki!
 * His mission is to pioneer an uninhabited island
 * Others tried this mission before and failed. Whatever left after them may help
   * Note: It may be good idea to not kill those who failed, but make them run away on a boat instead
+
+#Layout
+![Layout](http://s13.postimg.org/vwhn8420n/Screenshot_2015_11_01_15_50_55.png)
