@@ -68,3 +68,4 @@ Welcome to the PuzzleRPG wiki!
 * The character is an ambitious prehistoric man
 * His mission is to pioneer an uninhabited island
 * Others tried this mission before and failed. Whatever left after them may help
+  * Note: It may be good idea to not kill those who failed, but make them run away on a boat instead
