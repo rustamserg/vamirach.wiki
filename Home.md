@@ -1,7 +1,7 @@
-Welcome to the PuzzleRPG wiki!
+Welcome to the Vamirach wiki!
 
 # Overview
-* PuzzleRPG is turn based smartphone roguelike
+* Vamirach is turn based smartphone roguelike
 * Target audience are RPG fans in public transport, playing with 1 hand
 * The game should have simple visuals but deep gameplay - nearly like MUDs of the past
 * The goal of the game is to survive as long as possible in randomly generated world
